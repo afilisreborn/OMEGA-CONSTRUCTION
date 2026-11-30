@@ -1,0 +1,21 @@
+{
+  "name": "omega-construction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Omega Construction — Infrastructure and Construction Materials Supply Management System (MERN)",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test:server": "npm --prefix server test",
+    "test:client": "npm --prefix client test",
+    "test:e2e": "playwright test",
+    "test": "npm run test:server && npm run test:client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "@playwright/test": "^1.49.0"
+  }
+}
