@@ -2,6 +2,11 @@
 
 A full-stack **MERN** (MongoDB, Express.js, React, Node.js) web application for infrastructure engineering and construction materials supply management, built with a strict **black-and-white monochrome** architectural design system.
 
+## Live Deployment
+- **Production Website:** https://omega-construction-seven.vercel.app
+- **API Health:** https://omega-construction-seven.vercel.app/api/health
+- **GitHub Repository:** https://github.com/afilisreborn/OMEGA-CONSTRUCTION
+
 ## Key Features
 - **Public Website (8 Pages):** Home, About Us, Services, Materials Catalog (search, category/availability filters, sorting, pagination), Material Details (specs, stock, add to cart), Projects Portfolio, Project Details (budget, timeline, progress, required materials), and Contact Us.
 - **Role-Based Authentication:** JWT-authenticated Demo Login (`/login`) with `admin`, `staff`, and `customer` roles.
