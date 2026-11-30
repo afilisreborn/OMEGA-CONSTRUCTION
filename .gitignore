@@ -24,8 +24,14 @@ coverage/
 playwright-report/
 test-results/
 
+# Vercel
+.vercel/
+
 # OS & IDE
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
+.env*
